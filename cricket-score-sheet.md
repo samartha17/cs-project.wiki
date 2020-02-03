@@ -1,0 +1,3 @@
+
+## statement
+Cricket Score Sheet project is a simple project that we are going to build using the C programming language. It stores various information(using file handling concepts). regarding runs, wickets, overs, extras, and many more. The program should display runs, wickets, names of batsmen and bowlers, overs, extras, economy of bowler, strike rate of batsmen, etc. It also displays the date and time of the game. 
